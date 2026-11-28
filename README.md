@@ -45,7 +45,7 @@ Open the Vite URL shown (normally `http://localhost:5173`).
 The public contact section is configured with:
 - Email: waseemanwarkhoso222@gmail.com
 - Phone: +92 340 3838594
-- Address: 123 Fitness Street, Lahore, Pakistan
+- Address: Fitness Street Near Ali Plus , Hyderabad, Pakistan
 
 Edit `frontend/src/config.js` to change the displayed details.
 
